@@ -3,3 +3,12 @@
 body{
     background: white;
 }
+.cointainer-fluid text-center{
+    margin-top: 50px;
+    text-align: center;
+    color: black;
+}
+li{
+    list-style: none;
+    font-size: 20px;
+}
